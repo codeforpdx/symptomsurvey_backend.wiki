@@ -1,6 +1,6 @@
-0. If you have 32-bit windows installed, you can't run docker. This is very uncommon so if you have 32-bit windows and need to get set up you can message me on the codeforPDX slack `@Alex Grant` or email me at `alex.h.w.grant@gmail.com`
+0. If you have 32-bit windows installed, or Windows Vista or lower, you can't run docker. This is very uncommon so if you have 32-bit windows and need to get set up you can message me on the codeforPDX slack `@Alex Grant` or email me at `alex.h.w.grant@gmail.com`
 
-1. First, if you don't have windows 10 professional or enterprise, download [docker toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/)
+1. First, if you don't have windows 10 professional or enterprise, but do have 64-bit windows, download [docker toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/)
 
     - If you do have professional or enterprise, download [docker for windows](https://docs.docker.com/docker-for-windows/install/)
 
