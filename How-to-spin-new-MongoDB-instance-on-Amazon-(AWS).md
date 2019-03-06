@@ -2,6 +2,8 @@
 the easy way, it can be obtained from Bitnami -
 https://bitnami.com/stack/mongodb/helm 
 
+and then load your json with a script similar to the following:
+
 ```python
 #!/usr/bin/env python
 
