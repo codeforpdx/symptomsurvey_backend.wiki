@@ -18,8 +18,8 @@ def all_json_list(filename='data/sample.json'):
     try:
         with open(filename) as f:
             return f.readlines()
-    except Exception as error1:
-        print('Oops, Exception: ' + error1)
+    except Exception:
+        print('Oops, Exception...')
         exit(1)
 
 client = MongoClient('mongodb://root:<secret>@127.0.0.1')
@@ -32,7 +32,7 @@ for each_row in all_json_list():
     try:
         valid_json_dict = json.loads(each_row)
         print collection.insert_one(valid_json_dict).inserted_id
-    except ValueError as error2:
+    except ValueError:
         continue
 
 print('Done loading collection to MongoDB')
